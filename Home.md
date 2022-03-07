@@ -1,5 +1,5 @@
-Bienvenido a **EjRecyclerViewPersonalizado **wiki!
-Puedes hacer **FORK **y proponer cambios productivos
+Bienvenido a **EjRecyclerViewPersonalizado**
+Puedes hacer **FORK** y proponer cambios productivos
 
 **Recursos:**
 * Android Studio
